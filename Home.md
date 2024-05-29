@@ -1,0 +1,1 @@
+Implicit solver for spherically symmetric wave equation with non linear source terms  to study well posedness of a class of K-essence theory
